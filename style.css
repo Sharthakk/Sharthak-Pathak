@@ -52,7 +52,7 @@ body {
 }
 
 .hand {
-    background-image: url("images/hand.svg");
+    background-image: url("images/Hand.svg");
     background-size: contain;
     background-position: center;
     width: 100vw;
